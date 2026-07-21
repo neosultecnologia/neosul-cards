@@ -3,189 +3,204 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gift Card de Acesso - Laiton</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<style>
-  * { box-sizing: border-box; margin:0; padding:0; }
-  body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: linear-gradient(135deg, #eef2f7 0%, #dbe4ef 100%);
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 40px 20px;
-  }
-  .giftcard {
-    width: 100%;
-    max-width: 460px;
-    background: linear-gradient(135deg, #0a2342 0%, #123a63 55%, #1c5aa8 100%);
-    border-radius: 20px;
-    box-shadow: 0 25px 55px rgba(10, 35, 66, 0.35);
-    padding: 34px 30px;
-    color: #ffffff;
-    position: relative;
-    overflow: hidden;
-  }
-  .giftcard::before {
-    content: "";
-    position: absolute;
-    top: -60px; right: -60px;
-    width: 200px; height: 200px;
-    background: rgba(255,255,255,0.06);
-    border-radius: 50%;
-  }
-  .giftcard::after {
-    content: "";
-    position: absolute;
-    bottom: -80px; left: -40px;
-    width: 220px; height: 220px;
-    background: rgba(255,255,255,0.05);
-    border-radius: 50%;
-  }
-  .top-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 26px;
-    position: relative;
-    z-index: 1;
-  }
-  .badge {
-    display: inline-block;
-    background: rgba(255,255,255,0.15);
-    border: 1px solid rgba(255,255,255,0.35);
-    font-size: 10.5px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    padding: 5px 12px;
-    border-radius: 20px;
-  }
-  .brand {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: #cfe0f5;
-  }
-  .title {
-    font-size: 24px;
-    font-weight: 700;
-    margin-bottom: 4px;
-    position: relative;
-    z-index: 1;
-  }
-  .subtitle {
-    font-size: 13px;
-    color: #cfe0f5;
-    margin-bottom: 26px;
-    position: relative;
-    z-index: 1;
-  }
-  .qr-wrap {
-    background: #ffffff;
-    border-radius: 16px;
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    position: relative;
-    z-index: 1;
-  }
-  #qrcode {
-    display: flex;
-    justify-content: center;
-  }
-  .qr-caption {
-    font-size: 12px;
-    color: #5a6b80;
-    text-align: center;
-    line-height: 1.4;
-  }
-  .footer-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 26px;
-    position: relative;
-    z-index: 1;
-  }
-  .footer-row .ti {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-  }
-  .footer-row .date {
-    font-size: 12.5px;
-    color: #cfe0f5;
-  }
-  .holder {
-    margin-top: 18px;
-    font-size: 12.5px;
-    color: #cfe0f5;
-    position: relative;
-    z-index: 1;
-  }
-  .holder strong {
-    color: #ffffff;
-  }
-</style>
+<title>Bem-vindo à Neosul</title>
 </head>
-<body>
+<body style="margin:0; padding:0; background-color:#eef2f7; font-family:Arial, Helvetica, sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#eef2f7; padding:30px 0;">
+<tr>
+<td align="center">
 
-<div class="giftcard">
-  <div class="top-row">
-    <span class="badge">Cartão de Acesso</span>
-    <span class="brand">NEOSUL</span>
-  </div>
+<table role="presentation" width="480" cellpadding="0" cellspacing="0" style="max-width:480px; width:100%; background-color:#ffffff; border-radius:12px; border:1px solid #e1e8f0; overflow:hidden;">
 
-  <div class="title">Gift Card de Acesso</div>
-  <div class="subtitle">Escaneie o QR Code para visualizar os dados</div>
+  <!-- Header -->
+  <tr>
+    <td style="background-color:#0a2342; padding:28px 28px 22px 28px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td>
+            <span style="display:inline-block; background-color:rgba(255,255,255,0.15); color:#ffffff; font-size:11px; letter-spacing:1px; text-transform:uppercase; padding:5px 12px; border-radius:20px; border:1px solid rgba(255,255,255,0.35); font-family:Arial, sans-serif;">
+              Acesso aos Sistemas
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding-top:12px;">
+            <span style="color:#ffffff; font-size:22px; font-weight:bold; font-family:Arial, sans-serif;">
+              Bem-vindo(a) à Neosul
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding-top:6px;">
+            <span style="color:#cfe0f5; font-size:13px; font-family:Arial, sans-serif;">
+              Credenciais de acesso — Neosul Distribuidora
+            </span>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
 
-  <div class="holder">Destinado a: <strong>Laiton</strong></div>
+  <!-- Body -->
+  <tr>
+    <td style="padding:26px 28px 6px 28px;">
 
-  <div class="qr-wrap" style="margin-top:18px;">
-    <div id="qrcode"></div>
-    <div class="qr-caption">Aponte a câmera do celular para revelar<br>Artvendas · Locaweb · Qlik Sense · Aplicação</div>
-  </div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td style="font-size:12px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#1c5aa8; padding-bottom:8px; border-bottom:2px solid #eef2f7; font-family:Arial, sans-serif;">
+            Dados de Acesso
+          </td>
+        </tr>
+      </table>
 
-  <div class="footer-row">
-    <span class="ti">TI</span>
-    <span class="date">20/07/2026</span>
-  </div>
-</div>
+      <!-- Artvendas -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f9fc; border:1px solid #e1e8f0; border-left:4px solid #1c5aa8; border-radius:6px; margin-top:16px;">
+        <tr>
+          <td style="padding:14px 16px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td colspan="2" style="font-size:13px; font-weight:bold; color:#0a2342; padding-bottom:8px; font-family:Arial, sans-serif;">
+                  Artvendas — Empresa: neosulsc
+                </td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">E-mail</td>
+                <td align="right" style="font-size:13px; font-weight:bold; font-family:Consolas, monospace;"><a href="mailto:lailtonlfs2024@gmail.com" style="color:#0a2342; text-decoration:underline;">lailtonlfs2024@gmail.com</a></td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Senha</td>
+                <td align="right" style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Consolas, monospace;">102030</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
 
-<script>
-  const dados = [
-    "=== ACESSOS NEOSUL - LAITON ===",
-    "",
-    "[ARTVENDAS] Empresa: neosulsc",
-    "E-mail: lailtonlfs2024@gmail.com",
-    "Senha: 102030",
-    "",
-    "[LOCAWEB]",
-    "E-mail: gvrssul@neosuldistribuidora.com.br",
-    "Senha: Neosul@2026",
-    "",
-    "[QLIK SENSE]",
-    "Link: http://qlikgmm.ddns.net/sense/app/4220725a-ae20-4481-935d-66a6cf0f4e2d/sheet/PkSujF/state/analysis",
-    "Usuario: neosul",
-    "Senha: neo@rs42",
-    "",
-    "[APLICACAO]",
-    "Usuario: LAILSON.SANTOS",
-    "Senha: 2107"
-  ].join("\n");
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td align="center" style="font-size:11px; color:#9fb1c4; letter-spacing:1px; text-transform:uppercase; padding:16px 0; font-family:Arial, sans-serif;">
+            Locaweb
+          </td>
+        </tr>
+      </table>
 
-  new QRCode(document.getElementById("qrcode"), {
-    text: dados,
-    width: 200,
-    height: 200,
-    colorDark: "#0a2342",
-    colorLight: "#ffffff",
-    correctLevel: QRCode.CorrectLevel.M
-  });
-</script>
+      <!-- Locaweb -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f9fc; border:1px solid #e1e8f0; border-left:4px solid #1c5aa8; border-radius:6px; margin-bottom:16px;">
+        <tr>
+          <td style="padding:14px 16px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td colspan="2" style="font-size:13px; font-weight:bold; color:#0a2342; padding-bottom:8px; font-family:Arial, sans-serif;">
+                  Locaweb
+                </td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">E-mail</td>
+                <td align="right" style="font-size:13px; font-weight:bold; font-family:Consolas, monospace;"><a href="mailto:gvrssul@neosuldistribuidora.com.br" style="color:#0a2342; text-decoration:underline;">gvrssul@neosuldistribuidora.com.br</a></td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Senha</td>
+                <td align="right" style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Consolas, monospace;">Neosul@2026</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
 
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td align="center" style="font-size:11px; color:#9fb1c4; letter-spacing:1px; text-transform:uppercase; padding:16px 0; font-family:Arial, sans-serif;">
+            Qlik Sense
+          </td>
+        </tr>
+      </table>
+
+      <!-- Qlik Sense -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f9fc; border:1px solid #e1e8f0; border-left:4px solid #1c5aa8; border-radius:6px; margin-bottom:16px;">
+        <tr>
+          <td style="padding:14px 16px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td colspan="2" style="font-size:13px; font-weight:bold; color:#0a2342; padding-bottom:8px; font-family:Arial, sans-serif;">
+                  Qlik Sense
+                </td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Link</td>
+                <td align="right" style="font-size:13px; font-weight:bold; font-family:Consolas, monospace;"><a href="http://qlikgmm.ddns.net/sense/app/4220725a-ae20-4481-935d-66a6cf0f4e2d/sheet/PkSujF/state/analysis" style="color:#1c5aa8; text-decoration:underline;">qlikgmm.ddns.net</a></td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Usuário</td>
+                <td align="right" style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Consolas, monospace;">neosul</td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Senha</td>
+                <td align="right" style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Consolas, monospace;">neo@rs42</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td align="center" style="font-size:11px; color:#9fb1c4; letter-spacing:1px; text-transform:uppercase; padding:16px 0; font-family:Arial, sans-serif;">
+            Aplicação
+          </td>
+        </tr>
+      </table>
+
+      <!-- Aplicação -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f6f9fc; border:1px solid #e1e8f0; border-left:4px solid #1c5aa8; border-radius:6px; margin-bottom:16px;">
+        <tr>
+          <td style="padding:14px 16px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td colspan="2" style="font-size:13px; font-weight:bold; color:#0a2342; padding-bottom:8px; font-family:Arial, sans-serif;">
+                  Aplicação
+                </td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Usuário</td>
+                <td align="right" style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Consolas, monospace;">LAILSON.SANTOS</td>
+              </tr>
+              <tr>
+                <td style="font-size:13px; color:#5a6b80; padding:3px 0; font-family:Arial, sans-serif;">Senha</td>
+                <td align="right" style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Consolas, monospace;">2107</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+    </td>
+  </tr>
+
+  <!-- Note -->
+  <tr>
+    <td style="padding:0 28px 18px 28px;">
+      <span style="font-size:11px; color:#8695a8; font-family:Arial, sans-serif; line-height:1.5;">
+        Guarde este e-mail em local seguro. Recomenda-se a alteração da senha no primeiro acesso.
+      </span>
+    </td>
+  </tr>
+
+  <!-- Footer -->
+  <tr>
+    <td style="background-color:#f6f9fc; border-top:1px solid #e1e8f0; padding:16px 28px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td style="font-size:13px; font-weight:bold; color:#0a2342; font-family:Arial, sans-serif;">TI</td>
+          <td align="right" style="font-size:12.5px; color:#5a6b80; font-family:Arial, sans-serif;">20/07/2026</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+</table>
+
+</td>
+</tr>
+</table>
 </body>
 </html>
